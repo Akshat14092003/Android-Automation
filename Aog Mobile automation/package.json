@@ -1,0 +1,21 @@
+{
+  "name": "aog-mobile-automation",
+  "version": "2.0.0",
+  "description": "Detox automation suite for AOG Mobile",
+  "main": "index.js",
+  "scripts": {
+    "test:e2e:build": "detox build -c android.emu.debug",
+    "test:e2e": "detox test -c android.emu.debug -- --json --outputFile=reports/test-results.json",
+    "verify:no-skips": "node scripts/check-no-skips.js",
+    "report:excel": "node scripts/generate-test-cases-excel.js"
+  },
+  "devDependencies": {
+    "detox": "^20.27.3",
+    "jest": "^29.7.0",
+    "jest-circus": "^29.7.0",
+    "jest-html-reporter": "^4.4.0"
+  },
+  "dependencies": {
+    "exceljs": "^4.4.0"
+  }
+}

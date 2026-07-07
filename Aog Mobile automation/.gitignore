@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Environment variables (contains credentials)
+.env
+
+# Detox Test Artifacts (Screenshots and Videos)
+artifacts/
+*.mp4
+*.png
+*.jpeg
+*.jpg
+*.webm
+
+# Raw Test Reports (auto-generated)
+reports/*.json
+reports/*.html
+reports/*.xlsx
+
+# Operating System Files
+.DS_Store
+Thumbs.db
